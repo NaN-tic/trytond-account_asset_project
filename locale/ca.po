@@ -53,3 +53,7 @@ msgstr "Projectes d'inversió"
 msgctxt "view:account.asset.project:"
 msgid "Asset Project"
 msgstr "Projecte d'inversió"
+
+msgctxt "model:account.asset.project,string:"
+msgid "Account Asset Project"
+msgstr "Projecte d'inversió"
